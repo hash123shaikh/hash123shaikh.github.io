@@ -52,41 +52,60 @@
   </div>
 <main id="main">
 <h1 class="page-title">Projects</h1>
-  
+
   <article class="item">
-    <h4>Radiomics risk stratification in head and neck cancer</h4>
-    <p class="meta">ESTRO 2026 poster highlight</p>
+    <h4>Graph neural networks for head and neck cancer outcome prediction</h4>
+    <p class="meta">Sole author · submitted, Arabian Journal for Science and Engineering · <a href="https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC">code</a></p>
     <ul>
-      <li>Built a 10-feature signature (2 clinical, 8 radiomic) to predict locoregional recurrence.</li>
-      <li>Compared 5 metaheuristic algorithms, including a genetic algorithm, over 1,000+ candidate features.</li>
-      <li>AUC 0.82 (95% CI 0.62–0.95) in 327 patients treated with primary radiation, with SHAP explanations for each prediction.</li>
+      <li>Built patient-similarity graph neural networks (GCN, GraphSAGE, GAT) on CT radiomics of the primary and nodal tumour, trained on 294 patients from four Canadian centres and tested on 137 external patients (MAASTRO).</li>
+      <li>External AUC 0.85–0.87 for distant metastasis and 0.70–0.73 for survival, outperforming a published CNN in 9 of 12 settings.</li>
+      <li>Edgeless controls showed that the gain came from including the nodal tumour, not from the graph itself.</li>
     </ul>
-    <p class="tags">scikit-learn, NumPy, Pandas, SciPy</p>
+    <p class="tags">PyTorch, PyTorch Geometric, PyRadiomics, scikit-learn</p>
   </article>
   <article class="item">
-    <h4>Reproducibility study of a CNN prognosis model</h4>
-    <p class="meta">Under submission, Scientific Reports</p>
+    <h4>Reproducibility study of CNN prognosis models</h4>
+    <p class="meta">First author · under submission, Scientific Reports · <a href="https://github.com/hash123shaikh/reproducibility-hnc-cnn">code</a> · second prize, 16th Research Day</p>
     <ul>
-      <li>Re-ran the authors’ released code, data and Docker container. AUCs differed from the published ones by −0.22 to +0.10, and fixing the code issues took almost seven weeks.</li>
-      <li>External validation on a separate cohort (n=102) gave an AUC of 0.49–0.59, close to chance.</li>
-      <li>Scored the paper against CLAIM and TRIPOD+AI: high checklist compliance did not mean it was reproducible.</li>
+      <li>Reproduced the CNN and ANN models of Mateus et al. (Sci Rep 2023) from the released weights and by retraining over four random seeds.</li>
+      <li>Released weights matched the published AUCs within 0.01, but retrained models deviated by more than 0.03 in 6 of 18 cases; on 102 CMC Vellore patients the best distant-metastasis AUC fell from 0.86 to 0.74.</li>
+      <li>Our CLAIM audit scored 86% against the 95% the authors reported; resolving the barriers to reproduction took about seven weeks.</li>
     </ul>
+    <p class="tags">PyTorch, Docker, CLAIM, TRIPOD+AI</p>
   </article>
   <article class="item">
-    <h4>CT tumour segmentation with 3D CNNs</h4>
-    <p class="meta">With NIT Karnataka, Surathkal</p>
+    <h4>Radiomics-clinical signature for locoregional recurrence</h4>
+    <p class="meta">ESTRO 2026 digital poster highlight · AIHC 2025, Springer LNEE</p>
     <ul>
-      <li>Curated 167 CT cases (137 MAASTRO, 30 CMC Vellore) and trained a 3D nnU-Net for gross tumour volume. Dice was 0.62 on MAASTRO, 0.63 on CMC and 0.65 combined.</li>
-      <li>Co-author of AGSR-Net, which lifts Dice from 0.70 to 0.73 and cuts HD95 from 33.92 to 21.22 mm across 896 patients.</li>
+      <li>Compared seven feature-selection methods (LASSO, SelectKBest and five metaheuristics) with five classifiers on prospective planning-CT radiomics.</li>
+      <li>The final 10-feature signature (2 clinical, 8 radiomic) reached a hold-out AUC of 0.82 (95% CI 0.66–0.94) in 176 chemoradiation patients.</li>
+      <li>A companion first-author paper was accepted at AIHC 2025 (Springer LNEE).</li>
+    </ul>
+    <p class="tags">scikit-learn, PyRadiomics, NumPy, Pandas</p>
+  </article>
+  <article class="item">
+    <h4>CT tumour segmentation with 3D nnU-Net</h4>
+    <p class="meta">With NIT Karnataka, Surathkal · third prize, National Symposium on Health Data and AI</p>
+    <ul>
+      <li>Curated CMC Vellore CT scans and tumour contours to train a 3D nnU-Net on 166 patients (136 public HN1, 30 CMC).</li>
+      <li>Adding the CMC cases raised the median Dice from 0.60 to 0.71 (global Dice 0.63 to 0.65); preprint on medRxiv, 2026.</li>
     </ul>
     <p class="tags">nnU-Net, 3D Slicer, ITK-SNAP</p>
   </article>
   <article class="item">
-    <h4>Prospective imaging study, 2,000+ patients</h4>
+    <h4>AGSR-Net: anatomy-guided skip-connection recalibration</h4>
+    <p class="meta">With NIT Karnataka, Surathkal · under submission, International Journal of Biomedical Imaging</p>
+    <ul>
+      <li>Adds lightweight 3D squeeze-and-excitation blocks to nnU-Net skip connections to suppress background and artefact features before decoder fusion.</li>
+      <li>On 896 patients from two public and one private dataset, median Dice rose from 0.70 to 0.73 and mean HD95 fell from 33.92 to 21.22 mm.</li>
+    </ul>
+  </article>
+  <article class="item">
+    <h4>Prospective imaging study, 1,400+ patients</h4>
     <p class="meta">DBT/Wellcome Trust India Alliance</p>
     <ul>
       <li>Built the DICOM retrieval pipeline on Orthanc PACS, then automated segmentation and PyRadiomics extraction for the whole cohort.</li>
-      <li>Set up AWS S3 backups with automatic error recovery for a five-year, multisite radiotherapy study.</li>
+      <li>Set up AWS S3 backups with automatic error recovery for the five-year study.</li>
     </ul>
     <p class="tags">Python, Orthanc, DICOM/NIfTI, PyRadiomics, Bash</p>
   </article>
@@ -99,14 +118,14 @@
   </article>
   <article class="item">
     <h4>MGAttCNNMD: multimodal survival prediction</h4>
-    <p class="meta">M.Tech thesis, Aligarh Muslim University, advised by Prof. Rashid Ali</p>
+    <p class="meta">M.Tech thesis, Aligarh Muslim University, advised by Prof. Rashid Ali · <a href="https://github.com/hash123shaikh/Master-Thesis">code</a></p>
     <ul>
-      <li>Three gated-attention CNNs (clinical, copy number, gene expression) fused by a stacked random forest.</li>
+      <li>Multimodal Gated Attention Convolutional Neural Network integrating Multidimensional Data: three gated-attention CNNs (clinical, copy-number alteration, gene expression) fused by a stacked random forest.</li>
       <li>91.2% accuracy for breast cancer survival on METABRIC, ahead of every single-modality baseline.</li>
     </ul>
   </article>
 
-<footer>Last updated October 2026. <a href="../files/CV_Hasan_Shaikh.pdf">Download the CV</a>.</footer>
+<footer>Last updated November 2026. <a href="../files/CV_Hasan_Shaikh.pdf">Download the CV</a>.</footer>
 </main>
 </div>
 <script src="../assets/theme.js"></script>
