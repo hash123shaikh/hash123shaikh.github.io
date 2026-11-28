@@ -309,3 +309,22 @@ main h2::after{content:"";position:absolute;left:0;bottom:0;width:2rem;height:3p
 .contact{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:0 var(--radius) var(--radius) 0;padding:1rem 1.2rem}
 
 @media (max-width:30rem){.awards{grid-template-columns:1fr}.hero-box,.page-head{padding:1rem}}
+
+/* home: three at-a-glance cards */
+.glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:1rem}
+.glance article{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:var(--radius);padding:.9rem 1rem 1rem;display:flex;flex-direction:column}
+.glance .g-now{--accent:var(--blue)}
+.glance .g-focus{--accent:var(--teal)}
+.glance .g-next{--accent:var(--red);background:var(--t-red)}
+.g-label{font-size:.74rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin:0 0 .45rem}
+.g-label i{margin-right:.3rem}
+.glance h3{font-size:1rem;line-height:1.35;margin:0 0 .4rem}
+.glance p{margin:0;font-size:.88rem;color:var(--muted)}
+.glance .chips{margin-top:.2rem}
+.glance .chips li{font-size:.74rem;background:var(--t-teal);border-color:transparent}
+.g-btn{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;font-weight:600;font-size:.86rem;padding:.4rem .85rem;border-radius:7px;background:var(--red);color:#fff;text-decoration:none}
+.g-btn:hover{background:var(--blue);color:#fff}
+.glance .g-next p:last-child{margin-top:auto}
+@media (max-width:62rem){.glance{grid-template-columns:1fr}}
+.glance .g-label{color:var(--accent)}
+.glance .g-next p.g-sub{color:var(--ink);opacity:.8;margin-bottom:.2rem}
