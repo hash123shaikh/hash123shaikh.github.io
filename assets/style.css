@@ -221,3 +221,18 @@ footer{margin-top:2rem;padding-top:1rem;color:var(--muted);font-size:.84rem;bord
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.top,.card{display:none}.wrap{display:block}main{border:0}}
+
+/* plain academic home page */
+.about p{max-width:42rem}
+.about .links{color:var(--muted)}
+.selected{list-style:none;margin:0 0 1rem;padding:0}
+.selected li{margin:0 0 1rem;max-width:44rem}
+.selected p{margin:0}
+.selected .t{font-weight:600}
+.selected .t a{color:var(--ink);text-decoration:none}
+.selected .t a:hover{color:var(--red)}
+.selected li p:not(.t){color:var(--muted);font-size:.94rem}
+.cv{list-style:none;margin:0;padding:0}
+.cv li{display:grid;grid-template-columns:7rem 1fr;gap:.5rem;padding:.3rem 0;font-size:.95rem}
+.cv time{color:var(--muted)}
+@media (max-width:48rem){.cv li{grid-template-columns:1fr;gap:0}}

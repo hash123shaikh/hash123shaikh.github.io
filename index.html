@@ -46,92 +46,46 @@
   <p class="open"><span class="dot" aria-hidden="true"></span>Open to PhD positions</p>
 </aside>
 <main id="main">
-<section class="hero">
-  <p class="kicker">Data Scientist · Medical imaging AI</p>
-  <h1>Medical imaging AI that still works at the <em>next hospital</em>.</h1>
-  <p class="lead">I am Hasan. I build imaging models for cancer, and then I test whether they hold up on new patients, new scanners and new hospitals.</p>
-  <div class="cta">
-    <a class="btn solid" href="projects/"><i class="fa-solid fa-flask"></i> See my research</a>
-    <a class="btn" href="files/CV_Hasan_Shaikh.pdf"><i class="fa-solid fa-file-arrow-down"></i> Download CV</a>
-  </div>
+<section class="about">
+<h1 class="page-title">Hasan Shaikh</h1>
+<p>I am a data scientist at the Quantitative Imaging Research and AI Lab (<a href="https://qirail.cmcvellore.edu.in/">QIRAIL</a>), Christian Medical College Vellore, where I work on CT imaging of head and neck cancer. I trained as a computer scientist, with a B.Tech from AKTU and an M.Tech from Aligarh Muslim University, and moved into medical imaging because I wanted my work to reach patients.</p>
+<p>Most of my work comes back to one question: does a model that works in one hospital still work in the next? I have built radiomics signatures, CT segmentation models and graph neural networks, and I reproduced a published deep learning study to see whether its results held on our own patients. They did not fully hold, and that result shaped how I work.</p>
+<p>I am now looking for a <strong>PhD position in medical imaging AI</strong>, to work on models that generalise across hospitals and can explain their predictions: foundation models, multimodal learning and reproducible, externally validated research.</p>
+<p class="links"><a href="files/CV_Hasan_Shaikh.pdf">CV</a> · <a href="mailto:hasanshaikh3198@gmail.com">Email</a> · <a href="https://scholar.google.com/citations?user=9jjwZ8cAAAAJ">Google Scholar</a> · <a href="https://github.com/hash123shaikh">GitHub</a> · <a href="https://www.linkedin.com/in/hasann-shaikh/">LinkedIn</a></p>
 </section>
 
 <section class="block">
-  <h2>At a glance</h2>
-  <ul class="stats">
-    <li class="tint-blue"><b>1,400+</b><span>patients in the prospective imaging pipeline I built</span></li>
-    <li class="tint-teal"><b>0.85–0.87</b><span>external AUC for metastasis with my graph networks</span></li>
-    <li class="tint-violet"><b>896</b><span>patients in the AGSR-Net segmentation study</span></li>
-    <li class="tint-amber"><b>7</b><span>papers, preprints and abstracts</span></li>
-    <li class="tint-red"><b>3</b><span>prizes and highlights, including ESTRO 2026</span></li>
-  </ul>
+<h2>News</h2>
+<ul class="news">
+  <li><time>Nov 2026</time><span>Submitted my graph neural network paper to the <em>Arabian Journal for Science and Engineering</em> (<a href="https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC">code</a>).</span></li>
+  <li><time>Oct 2026</time><span>Second prize at the 16th Research Day, CMC Vellore, for our reproducibility study.</span></li>
+  <li><time>Sep 2026</time><span>Organised the 3rd Workshop on Radiomics and Auto-Segmentation at CMC Vellore.</span></li>
+  <li><time>May 2026</time><span>Our radiomics-clinical signature was a digital poster highlight at ESTRO 2026, Stockholm.</span></li>
+  <li><time>Mar 2026</time><span>Segmentation preprint posted on <a href="https://doi.org/10.64898/2026.03.12.26347996">medRxiv</a>.</span></li>
+</ul>
 </section>
 
 <section class="block">
-  <h2>Who I am</h2>
-  <ul class="facts">
-    <li class="tint-blue"><i class="fa-solid fa-code"></i><p><strong>A computer scientist by training.</strong> B.Tech and M.Tech in Computer Science and Engineering, from AKTU Lucknow and Aligarh Muslim University.</p></li>
-    <li class="tint-teal"><i class="fa-solid fa-x-ray"></i><p><strong>A medical imaging researcher by choice.</strong> Since 2024 I work at QIRAIL, Christian Medical College Vellore, where models meet real patients.</p></li>
-    <li class="tint-violet"><i class="fa-solid fa-scale-balanced"></i><p><strong>A builder who also tests.</strong> I design pipelines and models, then reproduce, ablate and externally validate them, including other people's.</p></li>
-    <li class="tint-amber"><i class="fa-solid fa-chalkboard-user"></i><p><strong>A teacher and organiser.</strong> I have run three hands-on workshops on radiomics and auto-segmentation for clinicians and researchers.</p></li>
-  </ul>
+<h2>Selected work</h2>
+<ul class="selected">
+  <li><p class="t"><a href="projects/">Graph neural networks for head and neck cancer outcome prediction</a></p>
+      <p>Sole author, submitted. External AUC 0.85–0.87 for distant metastasis on 137 patients; the gain came from including the nodal tumour, not from the graph. <a href="https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC">Code</a></p></li>
+  <li><p class="t"><a href="projects/">Reproducing published CNN prognosis models</a></p>
+      <p>First author, under submission at <em>Scientific Reports</em>. Released weights matched the paper, but retrained models drifted and accuracy dropped on 102 patients from our hospital. <a href="https://github.com/hash123shaikh/reproducibility-hnc-cnn">Code</a></p></li>
+  <li><p class="t"><a href="projects/">Radiomics-clinical signature for locoregional recurrence</a></p>
+      <p>Hold-out AUC 0.82 in 176 prospectively collected patients; ESTRO 2026 digital poster highlight.</p></li>
+</ul>
+<p><a href="projects/">All research</a> · <a href="publications/">All publications</a></p>
 </section>
 
 <section class="block">
-  <h2>My journey</h2>
-  <ol class="timeline">
-    <li class="tl-blue"><time>2017–2021</time><h3>B.Tech, Computer Science and Engineering</h3><p>AKTU Lucknow. Honors degree, top 1% of 128 students. I learned to build software.</p></li>
-    <li class="tl-violet"><time>2021–2023</time><h3>M.Tech, Aligarh Muslim University</h3><p>My first cancer AI model: multimodal deep learning for survival, 91.2% accuracy on METABRIC, later an Elsevier book chapter.</p></li>
-    <li class="tl-amber"><time>2023–2024</time><h3>Research Analyst, STARlab Capital</h3><p>Backtesting trading strategies showed me how easily a model can fit the past and fail on the future.</p></li>
-    <li class="tl-teal"><time>2024</time><h3>Data Scientist, QIRAIL, CMC Vellore</h3><p>Built the data pipeline for a 1,400+ patient prospective imaging study, then segmentation and radiomics models on top of it.</p></li>
-    <li class="tl-red"><time>2025</time><h3>Testing published models</h3><p>Reproduced a published CNN study: its released weights matched the paper, but retrained models drifted and accuracy fell on our patients.</p></li>
-    <li class="tl-blue"><time>2026</time><h3>Recognition and new methods</h3><p>ESTRO 2026 digital poster highlight, second prize at the 16th Research Day, and a sole-author graph neural network paper under review.</p></li>
-    <li class="tl-teal now"><time>Next</time><h3>A PhD in medical imaging AI</h3><p>To work on foundation models, multimodal learning and explainable, reproducible AI that generalises across hospitals.</p></li>
-  </ol>
-</section>
-
-<section class="block">
-  <h2>How I work</h2>
-  <ul class="steps">
-    <li class="tint-blue" style="--accent:var(--blue)"><h3>Start from the clinic</h3><p>Every project begins with a question a clinician would ask.</p></li>
-    <li class="tint-teal" style="--accent:var(--teal)"><h3>Get the data right</h3><p>Clean DICOM, checked contours and honest cohort definitions come first.</p></li>
-    <li class="tint-violet" style="--accent:var(--violet)"><h3>Build the model</h3><p>The simplest model that could work, then the ambitious one.</p></li>
-    <li class="tint-red" style="--accent:var(--red)"><h3>Try to break it</h3><p>External cohorts, ablations and edgeless controls before any claim.</p></li>
-    <li class="tint-amber" style="--accent:var(--amber)"><h3>Share it</h3><p>Open code and full reporting, so that others can check the result.</p></li>
-  </ul>
-  <blockquote class="quote"><p>“The first principle is that you must not fool yourself, and you are the easiest person to fool.”</p><cite>Richard P. Feynman, <em>Cargo Cult Science</em>, 1974</cite></blockquote>
-</section>
-
-<section class="block">
-  <h2>Mission and vision</h2>
-  <div class="mv">
-    <div class="tint-blue" style="--accent:var(--blue)"><p class="kicker" style="color:var(--blue)">Mission</p><p>To build medical imaging models that are tested before they are trusted: validated on new hospitals, reproducible by others, and clear about what drives each prediction.</p></div>
-    <div class="tint-teal" style="--accent:var(--teal)"><p class="kicker" style="color:var(--teal)">Vision</p><p>A future where a patient in Vellore benefits from imaging AI as reliable as anywhere in the world, because it was built and checked to work for both.</p></div>
-  </div>
-</section>
-
-<section class="block">
-  <h2>Research interests</h2>
-  <div class="groups">
-    <div class="tint-blue" style="--accent:var(--blue)"><h3>Generalisation</h3><ul class="chips"><li>Domain shift</li><li>External validation</li><li>Multicentre data</li></ul></div>
-    <div class="tint-violet" style="--accent:var(--violet)"><h3>Models</h3><ul class="chips"><li>Foundation models</li><li>Multimodal learning</li><li>Graph neural networks</li></ul></div>
-    <div class="tint-red" style="--accent:var(--red)"><h3>Trust</h3><ul class="chips"><li>Explainable AI</li><li>Reproducibility</li><li>TRIPOD+AI, CLAIM</li></ul></div>
-    <div class="tint-teal" style="--accent:var(--teal)"><h3>Automation</h3><ul class="chips"><li>Agentic AI</li><li>Reproducible pipelines</li></ul></div>
-    <div class="tint-amber" style="--accent:var(--amber)"><h3>Applications</h3><ul class="chips"><li>Radiomics</li><li>Tumour segmentation</li><li>Outcome prediction</li></ul></div>
-  </div>
-  <blockquote class="quote"><p>“All models are wrong, but some are useful.”</p><cite>George E. P. Box</cite></blockquote>
-</section>
-
-<section class="block">
-  <h2>News</h2>
-  <ul class="news">
-    <li><time>Nov 2026</time><span>Graph neural network paper submitted to the <em>Arabian Journal for Science and Engineering</em> (<a href="https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC">code</a>).</span></li>
-    <li><time>Oct 2026</time><span>Second prize at the 16th Research Day, CMC Vellore, for the reproducibility study.</span></li>
-    <li><time>Sep 2026</time><span>Organised the 3rd Workshop on Radiomics and Auto-Segmentation at CMC Vellore.</span></li>
-    <li><time>May 2026</time><span>Digital poster highlight at ESTRO 2026, Stockholm (<a href="https://doi.org/10.1016/S0167-8140(26)01979-1">abstract</a>).</span></li>
-    <li><time>Mar 2026</time><span>Segmentation preprint posted on <a href="https://doi.org/10.64898/2026.03.12.26347996">medRxiv</a>.</span></li>
-    <li><time>Dec 2025</time><span>Presented metaheuristic radiomics work at AIHC 2025, NIT Calicut.</span></li>
-  </ul>
+<h2>Background</h2>
+<ul class="cv">
+  <li><time>2024 – now</time><span>Data Scientist, QIRAIL, Christian Medical College Vellore</span></li>
+  <li><time>2023 – 2024</time><span>Research Analyst, STARlab Capital, Lucknow</span></li>
+  <li><time>2021 – 2023</time><span>M.Tech, Computer Science and Engineering, Aligarh Muslim University</span></li>
+  <li><time>2017 – 2021</time><span>B.Tech, Computer Science and Engineering, AKTU Lucknow</span></li>
+</ul>
 </section>
 <footer>Last updated November 2026. <a href="files/CV_Hasan_Shaikh.pdf">Download the CV</a>.</footer>
 </main>
