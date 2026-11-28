@@ -252,3 +252,16 @@ main h2::after{content:"";position:absolute;left:0;bottom:0;width:2rem;height:3p
 .selected li{border-left:3px solid var(--line);padding-left:.9rem}
 .selected li:hover{border-left-color:var(--red)}
 @media (max-width:48rem){.status div{grid-template-columns:1fr;gap:.15rem}}
+
+/* about and themes */
+.about h2.sub{margin-top:.4rem}
+.about p{max-width:44rem}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.themes article{border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:var(--radius);padding:1rem 1.1rem;background:var(--panel)}
+.themes article:nth-child(2){border-top-color:var(--teal)}
+.themes article:nth-child(3){border-top-color:var(--violet)}
+.themes article:nth-child(4){border-top-color:var(--red);background:var(--t-red)}
+.themes h3{margin:0 0 .45rem}
+.themes p{font-size:.93rem;margin:0 0 .6rem;color:var(--ink)}
+.themes .more{margin:0;font-size:.86rem;font-weight:600}
+@media (max-width:48rem){.themes{grid-template-columns:1fr}}
