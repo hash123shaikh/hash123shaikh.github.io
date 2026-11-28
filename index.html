@@ -54,8 +54,12 @@
   <div><dt>What interests me</dt><dd>Medical imaging models that still work at a new hospital: foundation models, multimodal learning, and explainable, reproducible AI</dd></div>
   <div class="next"><dt>What is next</dt><dd><strong>A PhD position in medical imaging AI.</strong> <a href="contact/">Get in touch</a></dd></div>
 </dl>
-<p>I trained as a computer scientist, with a B.Tech from AKTU and an M.Tech from Aligarh Muslim University, and moved into medical imaging because I wanted my work to reach patients. At CMC Vellore I have built the data pipeline for a 1,400+ patient imaging study, radiomics signatures, CT segmentation models and graph neural networks for head and neck cancer.</p>
-<p>One result changed how I work. When I reproduced a published deep learning study, its released weights matched the paper, but retrained models drifted and accuracy dropped on our own patients. Since then I test every model I build on data it has never seen, and I share the code so that others can check it.</p>
+<h2 class="sub">About me</h2>
+<p>I came to medical imaging through computer science. I finished my B.Tech at AKTU Lucknow with an honours degree, in the top 1% of my class, and then did an M.Tech at Aligarh Muslim University. There, with Prof. Rashid Ali, I built my first cancer model: a multimodal network that combined clinical, copy-number and gene-expression data to predict breast cancer survival. It reached 91.2% accuracy on METABRIC and became a chapter in an Elsevier book.</p>
+<p>After six months in quantitative finance, where backtesting trading strategies taught me how easily a model can fit the past and fail on the future, I joined the Quantitative Imaging Research and AI Lab at Christian Medical College Vellore in 2024. CMC is one of India's leading cancer centres, and working there puts me next to the radiation oncologists, physicists and patients that my models are meant for.</p>
+<p>My work covers the whole path from scanner to prediction. I built the DICOM pipeline for a prospective imaging study of more than 1,400 head and neck cancer patients, curated CT data for segmentation models with NIT Karnataka, and contributed cases to CHAVI, India's first national oncology imaging biobank. On top of that data I developed a radiomics-clinical signature for recurrence, selected as a digital poster highlight at ESTRO 2026, and graph neural networks that predict metastasis and survival from the primary and nodal tumour together.</p>
+<p>One result changed how I think. When I reproduced a published deep learning study for head and neck cancer, its released weights matched the paper, but models retrained from the same code drifted, and accuracy dropped on our own patients. A model can look excellent in one dataset and still fail in the next hospital. Since then I treat external validation, ablation and open code as part of the work, not as an extra.</p>
+<p>I believe the greatest benefit of medical imaging AI will come where expert clinicians are scarce, and that is also where an untested model can do the most harm. That is what I want my PhD to be about: imaging models that generalise across hospitals, explain what drives their predictions, and can be reproduced by anyone.</p>
 </section>
 
 <section class="block">
@@ -70,16 +74,26 @@
 </section>
 
 <section class="block">
-<h2>Selected work</h2>
-<ul class="selected">
-  <li><p class="t"><a href="projects/">Graph neural networks for head and neck cancer outcome prediction</a></p>
-      <p>Sole author, submitted. External AUC 0.85–0.87 for distant metastasis on 137 patients; the gain came from including the nodal tumour, not from the graph. <a href="https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC">Code</a></p></li>
-  <li><p class="t"><a href="projects/">Reproducing published CNN prognosis models</a></p>
-      <p>First author, under submission at <em>Scientific Reports</em>. Released weights matched the paper, but retrained models drifted and accuracy dropped on 102 patients from our hospital. <a href="https://github.com/hash123shaikh/reproducibility-hnc-cnn">Code</a></p></li>
-  <li><p class="t"><a href="projects/">Radiomics-clinical signature for locoregional recurrence</a></p>
-      <p>Hold-out AUC 0.82 in 176 prospectively collected patients; ESTRO 2026 digital poster highlight.</p></li>
-</ul>
-<p><a href="projects/">All research</a> · <a href="publications/">All publications</a></p>
+<h2>Research themes</h2>
+<div class="themes">
+  <article><h3>Will it work at the next hospital?</h3>
+    <p>I test whether published and in-house models hold up on new patients and new centres. My reproduction of a CNN prognosis study found that released weights matched the paper but retrained models drifted, and that accuracy fell on 102 patients from our hospital. The work won second prize at the 16th Research Day.</p>
+    <p class="more"><a href="https://github.com/hash123shaikh/reproducibility-hnc-cnn">Code</a> · <a href="publications/#p2">Paper</a></p></article>
+  <article><h3>Seeing the whole tumour</h3>
+    <p>Most imaging models look only at the primary tumour. My graph neural networks describe the primary and nodal tumour together and link similar patients; on 137 external patients they reached an AUC of 0.85–0.87 for distant metastasis, and controls showed that the nodal tumour, not the graph, drove the gain.</p>
+    <p class="more"><a href="https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC">Code</a> · <a href="publications/#p1">Paper</a></p></article>
+  <article><h3>From scanner to dataset</h3>
+    <p>Good models start with good data. I build DICOM pipelines, curate tumour contours and train segmentation models: adding our CMC cases to a 3D nnU-Net raised the median Dice from 0.60 to 0.71, and AGSR-Net improved it from 0.70 to 0.73 across 896 patients.</p>
+    <p class="more"><a href="projects/">Projects</a> · <a href="publications/#p6">Preprint</a></p></article>
+  <article><h3>What I want to work on next</h3>
+    <p>Foundation models that learn robust representations from medical images, multimodal models that combine imaging with clinical data, explainable predictions that clinicians can question, and agentic AI that makes reproduction and external validation routine.</p>
+    <p class="more"><a href="contact/">Talk to me about a PhD</a></p></article>
+</div>
+</section>
+
+<section class="block">
+<h2>Beyond the lab</h2>
+<p>I also teach and organise. I ran all three Workshops on Radiomics and Auto-Segmentation at CMC Vellore, hands-on courses for clinicians, medical physicists and researchers, and helped run the Head and Neck Cancer Survivorship Program and the 2nd Winter Symposium on Health Data and AI. I keep learning through summer schools at IIIT Hyderabad, MNIT Jaipur and NIT Arunachal Pradesh.</p>
 </section>
 
 <section class="block">
