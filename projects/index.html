@@ -4,70 +4,263 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Research – Hasan Shaikh</title>
-<meta name="description" content="Hasan Shaikh, data scientist at QIRAIL, Christian Medical College Vellore: medical imaging AI that generalises across hospitals, radiomics, graph neural networks and reproducible clinical AI.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="../assets/style.css?v=20261229">
+<meta name="description" content="Twelve projects by Hasan Shaikh in medical imaging AI for cancer: external validation, outcome prediction, segmentation and clinical data, four with interactive demos.">
+<link rel="canonical" href="https://hash123shaikh.github.io/projects/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Research – Hasan Shaikh">
+<meta property="og:description" content="Twelve projects by Hasan Shaikh in medical imaging AI for cancer: external validation, outcome prediction, segmentation and clinical data, four with interactive demos.">
+<meta property="og:url" content="https://hash123shaikh.github.io/projects/">
+<meta property="og:image" content="https://hash123shaikh.github.io/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=20261229c">
 <link rel="icon" href="../assets/img/hasan-shaikh.jpg">
+<script src="../assets/theme.js"></script>
+<noscript><style>.mode,.map,.compare input,.compare .line::after{display:none}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <div class="bar">
-    <a class="brand" href="../">Hasan Shaikh</a>
-    <nav class="tabs" aria-label="Pages">
-      <a href="../">Home</a>
-      <a href="../projects/" aria-current="page">Research</a>
-      <a href="../publications/">Publications</a>
-      <a href="../talks/">Talks and awards</a>
-      <a href="../experience/">Journey</a>
-      <a href="../contact/">Contact</a>
-      <a href="../files/CV_Hasan_Shaikh.pdf">CV</a>
-    </nav>
-    <button class="mode" type="button" aria-label="Switch between light and dark colours"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i></button>
-  </div>
+  <a class="brand" href="../">Hasan Shaikh</a>
+  <nav class="tabs" aria-label="Pages">
+    <a href="../">Home</a>
+    <a href="../projects/" aria-current="page">Research</a>
+    <a href="../publications/">Publications</a>
+    <a href="../talks/">Talks</a>
+    <a href="../experience/">Journey</a>
+    <a href="../contact/">Contact</a>
+    <a href="../files/CV_Hasan_Shaikh.pdf">CV</a>
+  </nav>
+  <button class="mode" type="button" aria-label="Switch between light and dark colours"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
 </header>
-<div class="wrap">
-<aside class="card">
-  <img class="avatar" src="../assets/img/hasan-shaikh.jpg" alt="Portrait of Hasan Shaikh" width="160" height="160">
-  <p class="name">Hasan Shaikh</p>
-  <p class="role">Data Scientist</p>
-  <p class="org"><a href="https://qirail.cmcvellore.edu.in/">QIRAIL, CMC Vellore</a></p>
-  <p class="where">Christian Medical College, Vellore, India</p>
-  <ul class="icons">
-    <li><a href="mailto:hasanshaikh3198@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
-    <li><a href="https://scholar.google.com/citations?user=9jjwZ8cAAAAJ" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar"></i></a></li>
-    <li><a href="https://github.com/hash123shaikh" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
-    <li><a href="https://orcid.org/0009-0009-3806-613X" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a></li>
-    <li><a href="https://www.linkedin.com/in/hasann-shaikh/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></li>
-    <li><a href="../files/CV_Hasan_Shaikh.pdf" aria-label="CV (PDF)"><i class="fa-solid fa-file-lines"></i></a></li>
-  </ul>
-  <p class="open"><span class="dot" aria-hidden="true"></span>Open to PhD positions</p>
-</aside>
 <main id="main">
-<header class="page-head"><h1 class="page-title">Research</h1><p class="intro">Twelve projects, from data infrastructure to new methods. The first four have an interactive web demo that you can try in your browser.</p></header>
-<h2 id="demos">Try them in your browser</h2>
-<div class="projects">
-<article class="proj demo p-blue"><div><h3><a href="https://hash123shaikh.github.io/trustworthy-multimodal-ai/">Trustworthy multimodal AI: when should it stay silent?</a></h3><p class="meta">Public data: NSCLC-Radiomics and NSCLC Radiogenomics</p><span class="result">Combining data types: +0.109 AUROC over clinical data alone</span><ul><li>Combines CT, radiology readings, RNA and clinical data to predict lung cancer type, then answers, answers with caution or declines.</li><li>Searches 10,113 PubMed passages; a second model checks every sentence of the explanation against its source.</li><li>Checking the evidence did not measurably help it notice its own mistakes, in 410 patients or in 78 from a new hospital.</li></ul><p class="tags">CT-FM · MedCPT · Qwen3-VL · DeBERTa · RAG</p></div><a class="shot" href="https://hash123shaikh.github.io/trustworthy-multimodal-ai/" tabindex="-1" aria-hidden="true"><img src="../assets/img/demos/trustworthy-ai.webp" alt="" width="800" height="500" loading="lazy"></a><p class="cta"><a class="btn solid" href="https://hash123shaikh.github.io/trustworthy-multimodal-ai/" aria-label="Interactive web demo: Trustworthy multimodal AI: when should it stay silent?"><i class="fa-solid fa-play" aria-hidden="true"></i> Interactive web demo</a><a class="btn" href="https://github.com/hash123shaikh/trustworthy-multimodal-ai" aria-label="Code on GitHub: Trustworthy multimodal AI: when should it stay silent?"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub</a></p></article>
-<article class="proj demo p-red"><div><h3><a href="https://hash123shaikh.github.io/ct-bodycomp-nsclc/">CT body composition: does the score travel?</a></h3><p class="meta">Public data: Lung1, NSCLC Radiogenomics and ACRIN 6668 · CT image: NSCLC-Radiomics, CC BY-NC 3.0</p><span class="result">780 patients from three public cohorts</span><ul><li>Measures muscle, fat, bone and emphysema automatically on the chest CT and combines them in one fixed survival score.</li><li>The score improved the model where it was built (C-index 0.584 to 0.597) but did not transfer to two other cohorts.</li><li>In the demo, choose any patient and see the CT with its segmentation.</li></ul><p class="tags">TotalSegmentator · Cox regression · TRIPOD+AI</p></div><a class="shot" href="https://hash123shaikh.github.io/ct-bodycomp-nsclc/" tabindex="-1" aria-hidden="true"><img src="../assets/img/demos/ct-body-composition.webp" alt="" width="800" height="500" loading="lazy"></a><p class="cta"><a class="btn solid" href="https://hash123shaikh.github.io/ct-bodycomp-nsclc/" aria-label="Interactive web demo: CT body composition: does the score travel?"><i class="fa-solid fa-play" aria-hidden="true"></i> Interactive web demo</a><a class="btn" href="https://github.com/hash123shaikh/ct-bodycomp-nsclc" aria-label="Code on GitHub: CT body composition: does the score travel?"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub</a></p></article>
-<article class="proj demo p-teal"><div><h3><a href="https://hash123shaikh.github.io/cervical-cancer-ml-pipeline/">Cervical cancer screening: an end-to-end ML pipeline</a></h3><p class="meta">Public data: UCI Cervical Cancer Risk Factors, 858 patients</p><span class="result">43 daily runs without a failure</span><ul><li>XGBoost scores the patient, K-means finds the closest risk group, and the more urgent answer sets the recall: 3 years, 12 months or refer now.</li><li>Running it every day exposed a hidden fault: the reported AUC of 0.85 was 0.60 once each patient was counted only once.</li><li>In the demo, choose a patient, compare the advice with the real biopsy and ask "what if?".</li></ul><p class="tags">XGBoost · SHAP · FastAPI · Docker · drift monitoring</p></div><a class="shot" href="https://hash123shaikh.github.io/cervical-cancer-ml-pipeline/" tabindex="-1" aria-hidden="true"><img src="../assets/img/demos/cervical-screening.webp" alt="" width="800" height="500" loading="lazy"></a><p class="cta"><a class="btn solid" href="https://hash123shaikh.github.io/cervical-cancer-ml-pipeline/" aria-label="Interactive web demo: Cervical cancer screening: an end-to-end ML pipeline"><i class="fa-solid fa-play" aria-hidden="true"></i> Interactive web demo</a><a class="btn" href="https://github.com/hash123shaikh/cervical-cancer-ml-pipeline" aria-label="Code on GitHub: Cervical cancer screening: an end-to-end ML pipeline"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub</a></p></article>
-<article class="proj demo p-violet"><div><h3><a href="https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/">Do gene networks help graph neural networks?</a></h3><p class="meta">Public data: TCGA-HNSC, STRING v12 and Reactome</p><span class="result">No detectable gain: C-index 0.594 vs 0.582 with a shuffled network</span><ul><li>Trained GCN, GAT and GraphSAGE on 519 patients with head and neck cancer, with the real gene network, a shuffled copy and none.</li><li>Simulations showed that a network helps only when linked genes act together and the model can find them.</li><li>In the demo, swap the network of any of 2,000 genes and see what happens to the prediction.</li></ul><p class="tags">PyTorch Geometric · integrated gradients · survival analysis</p></div><a class="shot" href="https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/" tabindex="-1" aria-hidden="true"><img src="../assets/img/demos/gene-networks.webp" alt="" width="800" height="500" loading="lazy"></a><p class="cta"><a class="btn solid" href="https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/" aria-label="Interactive web demo: Do gene networks help graph neural networks?"><i class="fa-solid fa-play" aria-hidden="true"></i> Interactive web demo</a><a class="btn" href="https://github.com/hash123shaikh/gene-network-prior-gnn-hnscc" aria-label="Code on GitHub: Do gene networks help graph neural networks?"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub</a></p></article>
+<div class="inner head">
+  <h1>Research</h1>
+  <p class="lead">Twelve projects, each told the same way: the question, what I did, what I found and why it matters. Results that did not work out are here too.</p>
+  <div class="filter" data-name="projects" role="group" aria-label="Show projects by kind of work" hidden><button class="all" type="button" value="all" aria-pressed="true">All</button><button type="button" value="red" aria-pressed="false" style="--c:var(--red)">Validation and trust</button><button type="button" value="blue" aria-pressed="false" style="--c:var(--blue)">Outcome prediction</button><button type="button" value="green" aria-pressed="false" style="--c:var(--green)">Segmentation</button><button type="button" value="ochre" aria-pressed="false" style="--c:var(--ochre)">Data and systems</button></div>
+  <p class="count small" role="status"></p>
 </div>
-<h2 id="research" class="more-projects">Clinical and research projects</h2>
-<div class="projects">
-<article class="proj p-blue"><h3>Graph neural networks for head and neck cancer outcome prediction</h3><p class="meta">Sole author · submitted, <em>Arabian Journal for Science and Engineering</em> · <a href="https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC">code</a></p><span class="result">External AUC 0.85–0.87 for distant metastasis</span><ul><li>Patient-similarity graph networks (GCN, GraphSAGE, GAT) on CT radiomics of the primary and nodal tumour.</li><li>Trained on 294 patients from four Canadian centres and tested on 137 external patients; outperformed a published CNN in 9 of 12 settings.</li><li>Edgeless controls showed that the gain came from including the nodal tumour, not from the graph itself.</li></ul><p class="tags">PyTorch · PyTorch Geometric · PyRadiomics</p></article>
-<article class="proj p-red"><h3>Reproducing and externally validating CNN prognosis models</h3><p class="meta">First author · under submission, <em>Scientific Reports</em> · <a href="https://github.com/hash123shaikh/reproducibility-hnc-cnn">code</a></p><span class="result">Second prize, 16th Research Day 2026</span><ul><li>Reproduced the CNN and ANN models of Mateus et al. (<em>Sci Rep</em> 2023) from released weights and by retraining over four seeds.</li><li>Released weights matched within 0.01 AUC, but retrained models deviated by more than 0.03 in 6 of 18 cases; on 102 CMC patients the best metastasis AUC fell from 0.86 to 0.74.</li><li>Our CLAIM audit scored 86% against the 95% the authors reported; resolving the barriers took about seven weeks.</li></ul><p class="tags">PyTorch · Docker · CLAIM · TRIPOD+AI</p></article>
-<article class="proj p-teal"><h3>Radiomics-clinical signature for locoregional recurrence</h3><p class="meta">ESTRO 2026 · AIHC 2025, Springer LNEE</p><span class="result">Hold-out AUC 0.82 (95% CI 0.66–0.94)</span><ul><li>Compared seven feature-selection methods (LASSO, SelectKBest and five metaheuristics) with five classifiers on prospective planning CT.</li><li>The final 10-feature signature (2 clinical, 8 radiomic) was tested in 176 chemoradiation patients and selected as an ESTRO 2026 digital poster highlight.</li><li>A companion first-author paper was accepted at AIHC 2025.</li></ul><p class="tags">scikit-learn · PyRadiomics</p></article>
-<article class="proj p-violet"><h3>AGSR-Net: anatomy-guided skip-connection recalibration</h3><p class="meta">With NIT Karnataka, Surathkal · under submission, <em>International Journal of Biomedical Imaging</em></p><span class="result">Median Dice 0.70 → 0.73 on 896 patients</span><ul><li>Adds lightweight 3D squeeze-and-excitation blocks to nnU-Net skip connections to suppress background and artefact features.</li><li>Mean HD95 fell from 33.92 to 21.22 mm across two public and one private dataset.</li></ul></article>
-<article class="proj p-amber"><h3>CT-only tumour segmentation with 3D nnU-Net</h3><p class="meta">With NIT Karnataka, Surathkal · <em>medRxiv</em> 2026</p><span class="result">Median Dice 0.60 → 0.71 with CMC data</span><ul><li>Curated CMC Vellore CT scans and contours for a 3D nnU-Net trained on 166 patients (136 public HN1, 30 CMC).</li><li>Third prize for the oral presentation at the 2nd National Symposium on Health Data and AI.</li></ul><p class="tags">nnU-Net · 3D Slicer</p></article>
-<article class="proj p-blue"><h3>Data infrastructure for a prospective imaging study</h3><p class="meta">DBT/Wellcome Trust India Alliance</p><span class="result">1,400+ patients</span><ul><li>Built the DICOM retrieval pipeline on Orthanc PACS, then automated segmentation and PyRadiomics extraction.</li><li>Set up AWS S3 backups with automated error recovery and coordinated annotation across units.</li></ul><p class="tags">Python · Orthanc · DICOM · AWS S3</p></article>
-<article class="proj p-teal"><h3>CHAVI: India's first national oncology imaging biobank</h3><p class="meta">With Tata Memorial Centre and IIT Kharagpur</p><span class="result">304+ de-identified cases</span><ul><li>Contributed cases with validated clinical and imaging metadata, anonymised with XNAT and Orthanc.</li></ul></article>
-<article class="proj p-violet"><h3>MGAttCNNMD: multimodal survival prediction</h3><p class="meta">M.Tech thesis, Aligarh Muslim University, advised by Prof. Rashid Ali · <a href="https://github.com/hash123shaikh/Master-Thesis">code</a></p><span class="result">91.2% accuracy on METABRIC</span><ul><li>Multimodal Gated Attention Convolutional Neural Network integrating Multidimensional Data: three gated-attention CNNs (clinical, copy-number alteration, gene expression) fused by a stacked random forest.</li></ul></article>
+<div class="inner">
+<section class="group" id="demos" style="padding-block:0">
+<h2>Try them in your browser</h2>
+<article class="work k-red" id="trustworthy" data-kind="red">
+  <div>
+    <p class="kind">Validation and trust</p>
+    <h3><a href="https://hash123shaikh.github.io/trustworthy-multimodal-ai/">Trustworthy multimodal AI</a></h3>
+    <p class="ask">When should a medical AI say it doesn’t know?</p>
+    <a class="shot" href="https://hash123shaikh.github.io/trustworthy-multimodal-ai/" tabindex="-1" aria-hidden="true"><img class="day" src="../assets/img/demos/trustworthy-ai-light.webp" width="1200" height="750" alt="" loading="lazy"><img class="night" src="../assets/img/demos/trustworthy-ai-dark.webp" width="1200" height="750" alt="" loading="lazy"></a>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Built a system that combines CT, radiology readings, RNA and clinical data to tell adenocarcinoma from squamous cell carcinoma, then answers, answers with caution or declines. It searches 10,113 PubMed passages, and a second model checks every sentence of the explanation against its source.</dd>
+      <dt>What I found</dt><dd>Combining the data types helped for cancer type: +0.109 AUROC over clinical data alone (95% CI 0.030 to 0.186, exploratory). Checking the evidence did not measurably help the system notice its own mistakes, in 410 patients or in 78 from a separate dataset.</dd>
+      <dt>Why it matters</dt><dd>A convincing explanation is not proof of a right answer. This had to be measured, not assumed.</dd>
+    </dl>
+    <div class="facts"><p><b>Data:</b> NSCLC-Radiomics, NSCLC Radiogenomics and NSCLC-Radiomics-Genomics, all public</p><p><b>Tools:</b> CT-FM, MedCPT, Qwen3-VL, DeBERTa, retrieval-augmented generation</p></div>
+    <p class="actions"><a class="btn solid" href="https://hash123shaikh.github.io/trustworthy-multimodal-ai/" aria-label="Open the demo: Trustworthy multimodal AI">Open the demo</a><a class="btn" href="https://github.com/hash123shaikh/trustworthy-multimodal-ai" aria-label="Code on GitHub: Trustworthy multimodal AI">Code on GitHub</a></p>
+  </div>
+</article>
+<article class="work k-red" id="body-composition" data-kind="red">
+  <div>
+    <p class="kind">Validation and trust</p>
+    <h3><a href="https://hash123shaikh.github.io/ct-bodycomp-nsclc/">CT body composition in lung cancer</a></h3>
+    <p class="ask">Can one chest CT say more about survival than the tumour does?</p>
+    <a class="shot" href="https://hash123shaikh.github.io/ct-bodycomp-nsclc/" tabindex="-1" aria-hidden="true"><img src="../assets/img/demos/ct-body-composition.webp" width="1200" height="750" alt="" loading="lazy"></a>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Measured muscle, fat, vertebral bone and emphysema automatically on 780 patients from three public cohorts, fixed one survival score, and only then tested it.</dd>
+      <dt>What I found</dt><dd>The score improved the model where it was built (C-index 0.584 to 0.597, 406 patients) but did not transfer to either new cohort (202 and 172 patients). The scan protocol is a possible reason: in one cohort, median measured emphysema was 12.2% on sharp images and 0.14% on soft ones.</dd>
+      <dt>Why it matters</dt><dd>Automated measurements can differ with the type of scan, so such scores need local validation first.</dd>
+    </dl>
+    <div class="facts"><p><b>Role:</b> Sole author, paper under submission</p><p><b>Data:</b> Lung1, NSCLC Radiogenomics and ACRIN 6668, public. CT picture: NSCLC Radiogenomics, CC BY 3.0, colours added</p><p><b>Tools:</b> TotalSegmentator, Cox regression, TRIPOD+AI</p></div>
+    <p class="actions"><a class="btn solid" href="https://hash123shaikh.github.io/ct-bodycomp-nsclc/" aria-label="Open the demo: CT body composition in lung cancer">Open the demo</a><a class="btn" href="https://github.com/hash123shaikh/ct-bodycomp-nsclc" aria-label="Code on GitHub: CT body composition in lung cancer">Code on GitHub</a></p>
+  </div>
+</article>
+<article class="work k-ochre" id="cervical" data-kind="ochre">
+  <div>
+    <p class="kind">Data and systems</p>
+    <h3><a href="https://hash123shaikh.github.io/cervical-cancer-ml-pipeline/">Cervical cancer screening pipeline</a></h3>
+    <p class="ask">What happens after a model is switched on?</p>
+    <a class="shot" href="https://hash123shaikh.github.io/cervical-cancer-ml-pipeline/" tabindex="-1" aria-hidden="true"><img class="day" src="../assets/img/demos/cervical-screening-light.webp" width="1200" height="750" alt="" loading="lazy"><img class="night" src="../assets/img/demos/cervical-screening-dark.webp" width="1200" height="750" alt="" loading="lazy"></a>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Built the whole path: XGBoost scores the patient, K-means finds the closest risk group, and the more urgent answer sets the recall at 3 years, 12 months or now. It runs as a demonstration service on public data with daily drift monitoring, and has not guided patient care.</dd>
+      <dt>What I found</dt><dd>It ran for 43 days without a failed run, and running it exposed a fault: the reported AUC of 0.85 came from patients counted more than once. Counted once each, it is 0.60 (95% CI 0.52 to 0.67).</dd>
+      <dt>Why it matters</dt><dd>A reported score can climb while the model gets no better on new patients. Monitoring needs checking too.</dd>
+    </dl>
+    <div class="facts"><p><b>Data:</b> UCI Cervical Cancer Risk Factors, 858 patients, public</p><p><b>Tools:</b> XGBoost, SHAP, FastAPI, Docker</p></div>
+    <p class="actions"><a class="btn solid" href="https://hash123shaikh.github.io/cervical-cancer-ml-pipeline/" aria-label="Open the demo: Cervical cancer screening pipeline">Open the demo</a><a class="btn" href="https://github.com/hash123shaikh/cervical-cancer-ml-pipeline" aria-label="Code on GitHub: Cervical cancer screening pipeline">Code on GitHub</a></p>
+  </div>
+</article>
+<article class="work k-blue" id="gene-networks" data-kind="blue">
+  <div>
+    <p class="kind">Outcome prediction</p>
+    <h3><a href="https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/">Gene networks and graph neural networks</a></h3>
+    <p class="ask">Does known biology make a neural network better at predicting progression?</p>
+    <a class="shot" href="https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/" tabindex="-1" aria-hidden="true"><img class="day" src="../assets/img/demos/gene-networks-light.webp" width="1200" height="750" alt="" loading="lazy"><img class="night" src="../assets/img/demos/gene-networks-dark.webp" width="1200" height="750" alt="" loading="lazy"></a>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Trained GCN, GAT and GraphSAGE on 519 patients with head and neck cancer, using real gene networks, shuffled copies and none. Simulations with up to 6,000 patients tested when a network can help.</dd>
+      <dt>What I found</dt><dd>No detectable gain for progression-free interval: C-index 0.594 with the real network and 0.582 with a shuffled one (difference 95% CI −0.040 to +0.063). The genes the model called important mostly reflected how connected they were. In simulations, a network helped only when linked genes act together and the model can find them.</dd>
+      <dt>Why it matters</dt><dd>An importance score can look like biology and come from the shape of the network. A shuffled copy is the control that shows it.</dd>
+    </dl>
+    <div class="facts"><p><b>Role:</b> Sole author, paper under submission</p><p><b>Data:</b> TCGA-HNSC, STRING v12 and Reactome, public</p><p><b>Tools:</b> PyTorch Geometric, integrated gradients, survival analysis</p></div>
+    <p class="actions"><a class="btn solid" href="https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/" aria-label="Open the demo: Gene networks and graph neural networks">Open the demo</a><a class="btn" href="https://github.com/hash123shaikh/gene-network-prior-gnn-hnscc" aria-label="Code on GitHub: Gene networks and graph neural networks">Code on GitHub</a></p>
+  </div>
+</article>
+</section>
+<section class="group" id="research" style="padding-block:0">
+<h2>Clinical and research projects</h2>
+<article class="work k-blue plain" id="gnn" data-kind="blue">
+  <div>
+    <p class="kind">Outcome prediction</p>
+    <h3>Graph networks for head and neck cancer outcomes</h3>
+    <p class="ask">Does it help to look at the lymph nodes, or at similar patients?</p>
+    <div class="scale"><p class="big">0.85–0.87</p><p>AUC for distant metastasis in 137 external patients</p></div>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Described the primary and nodal tumour together with CT radiomics and linked similar patients in a graph (GCN, GraphSAGE, GAT). Trained on 294 patients from four Canadian centres and tested on 137 external patients.</dd>
+      <dt>What I found</dt><dd>External AUC of 0.85–0.87 for distant metastasis, better than a published CNN in 9 of 12 settings. The gain came with adding the nodal tumour; controls without edges showed no clear gain from the graph.</dd>
+      <dt>Why it matters</dt><dd>The simple control changed the conclusion. Without it, the graph would have taken the credit.</dd>
+    </dl>
+    <div class="facts"><p><b>Role:</b> Sole author, under submission</p><p><b>Tools:</b> PyTorch, PyTorch Geometric, PyRadiomics</p></div>
+    <p class="actions"><a class="btn" href="https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC" aria-label="Code on GitHub: Graph networks for head and neck cancer outcomes">Code on GitHub</a><a class="btn" href="../publications/#p1" aria-label="See the paper details: publication 1">See the paper details</a></p>
+  </div>
+</article>
+<article class="work k-red plain" id="reproduction" data-kind="red">
+  <div>
+    <p class="kind">Validation and trust</p>
+    <h3>Reproducing a published prognosis model</h3>
+    <p class="ask">If I run the same code, do I get the same result?</p>
+    <div class="scale"><p class="small" style="margin:0">Best AUC for distant metastasis</p><div class="track" role="img" aria-label="Best AUC for distant metastasis: 0.86 for original patients, 0.74 for our patients"><i style="--from:48.0%;--to:72.0%"></i><b class="was" style="--x:72.0%"></b><b style="--x:48.0%"></b><span style="--x:72.0%">0.86</span><span style="--x:48.0%">0.74</span><small class="r" style="--x:72.0%">original patients</small><small class="l" style="--x:48.0%">our patients</small></div><p class="small" style="margin:1rem 0 0">Scale from 0.5 (coin toss) to 1.0 (perfect).</p></div>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Reproduced the CNN and ANN models of Mateus et al. (<em>Sci Rep</em> 2023) from their released weights and by retraining over four seeds, then tested them on 102 patients from CMC Vellore.</dd>
+      <dt>What I found</dt><dd>Released weights matched within 0.01 AUC. Retrained models deviated by more than 0.03 in 6 of 18 cases, and on our patients the best metastasis AUC fell from 0.86 to 0.74. Our CLAIM audit scored 86% against the 95% the authors reported.</dd>
+      <dt>Why it matters</dt><dd>Complete reporting does not guarantee a reproducible model. Resolving the barriers took about seven weeks.</dd>
+    </dl>
+    <div class="facts"><p><b>Role:</b> First author, under peer review</p><p><b>Award:</b> Second prize, 16th Research Day 2026</p><p><b>Tools:</b> PyTorch, Docker, CLAIM, TRIPOD+AI</p></div>
+    <p class="actions"><a class="btn" href="https://github.com/hash123shaikh/reproducibility-hnc-cnn" aria-label="Code on GitHub: Reproducing a published prognosis model">Code on GitHub</a><a class="btn" href="../publications/#p2" aria-label="See the paper details: publication 2">See the paper details</a></p>
+  </div>
+</article>
+<article class="work k-blue plain" id="signature" data-kind="blue">
+  <div>
+    <p class="kind">Outcome prediction</p>
+    <h3>A signature for locoregional recurrence</h3>
+    <p class="ask">Before we treat head and neck cancer, can we tell who is at risk of recurrence?</p>
+    <div class="scale"><p class="small" style="margin:0">AUC in 35 held-out patients, with 95% confidence interval</p><div class="track" role="img" aria-label="AUC 0.82, 95% confidence interval 0.66 to 0.94"><i style="--from:32%;--to:88%"></i><b style="--x:64%"></b><span style="--x:64%">0.82</span><small style="--x:32%">0.66</small><small style="--x:88%">0.94</small></div><p class="small" style="margin:1rem 0 0">Scale from 0.5 (coin toss) to 1.0 (perfect).</p></div>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Compared seven ways of choosing features (LASSO, SelectKBest and five metaheuristics) with five classifiers on prospective planning CT.</dd>
+      <dt>What I found</dt><dd>The final signature uses 10 features, 2 clinical and 8 radiomic. Built on 141 chemoradiation patients, it reached an AUC of 0.82 (95% CI 0.66 to 0.94) in 35 held-out patients from the same hospital.</dd>
+      <dt>Why it matters</dt><dd>The planning scan is made anyway, so a validated signal would need no extra scan. With 35 test patients the interval is wide, and external validation is planned.</dd>
+    </dl>
+    <div class="facts"><p><b>Shown at:</b> ESTRO 2026, Stockholm (digital poster highlight); related first-author paper accepted at AIHC 2025</p><p><b>Tools:</b> scikit-learn, PyRadiomics</p></div>
+    <p class="actions"><a class="btn" href="../publications/#p5" aria-label="See the paper details: publication 5">See the paper details</a></p>
+  </div>
+</article>
+<article class="work k-green plain" id="agsr-net" data-kind="green">
+  <div>
+    <p class="kind">Segmentation</p>
+    <h3>AGSR-Net for tumour segmentation</h3>
+    <p class="ask">Can a network learn to ignore the background?</p>
+    <div class="scale"><p class="small" style="margin:0">Median Dice (higher is better)</p><div class="track" role="img" aria-label="Median Dice (higher is better): 0.70 for nnU-Net, 0.73 for AGSR-Net"><i style="--from:57.1%;--to:65.7%"></i><b class="was" style="--x:57.1%"></b><b style="--x:65.7%"></b><span style="--x:48%">0.70</span><span style="--x:75%">0.73</span><small class="l" style="--x:57.1%">nnU-Net</small><small class="r" style="--x:65.7%">AGSR-Net</small></div><p class="small" style="margin:1rem 0 0">Scale from 0.50 to 0.85.</p></div>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Co-developed AGSR-Net, which adds small 3D squeeze-and-excitation blocks to the skip connections of nnU-Net, so that background and artefacts are suppressed.</dd>
+      <dt>What I found</dt><dd>On 896 patients from two public and one private dataset, median Dice rose from 0.70 to 0.73 and mean boundary error (HD95) fell from 33.92 to 21.22 mm.</dd>
+      <dt>Why it matters</dt><dd>Median overlap rose slightly while the mean boundary error fell by over a third. One number would hide that.</dd>
+    </dl>
+    <div class="facts"><p><b>Role:</b> Co-author, with NIT Karnataka, Surathkal; under submission</p></div>
+    <p class="actions"><a class="btn" href="../publications/#p3" aria-label="See the paper details: publication 3">See the paper details</a></p>
+  </div>
+</article>
+<article class="work k-green plain" id="nnunet" data-kind="green">
+  <div>
+    <p class="kind">Segmentation</p>
+    <h3>Head and neck tumour segmentation from CT alone</h3>
+    <p class="ask">How much do a few local cases help?</p>
+    <div class="scale"><p class="small" style="margin:0">Median Dice (higher is better)</p><div class="track" role="img" aria-label="Median Dice (higher is better): 0.60 for public data only, 0.71 for with CMC data"><i style="--from:44.4%;--to:68.9%"></i><b class="was" style="--x:44.4%"></b><b style="--x:68.9%"></b><span style="--x:44.4%">0.60</span><span style="--x:68.9%">0.71</span><small class="l" style="--x:44.4%">public data only</small><small class="r" style="--x:68.9%">with CMC data</small></div><p class="small" style="margin:1rem 0 0">Scale from 0.40 to 0.85.</p></div>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Curated CT scans and tumour contours from CMC Vellore and trained a 3D nnU-Net on 166 patients: 136 public (HN1) and 30 from CMC.</dd>
+      <dt>What I found</dt><dd>In three-fold cross-validation, adding the CMC cases raised the median Dice from 0.60 to 0.71, but the global Dice only from 0.63 to 0.65.</dd>
+      <dt>Why it matters</dt><dd>A few local cases may help, but the size of the gain depends on how it is measured.</dd>
+    </dl>
+    <div class="facts"><p><b>Role:</b> Co-author, with NIT Karnataka, Surathkal; <em>medRxiv</em> 2026</p><p><b>Award:</b> Third prize, oral, 2nd National Symposium on Health Data and AI</p><p><b>Tools:</b> nnU-Net, 3D Slicer</p></div>
+    <p class="actions"><a class="btn" href="../publications/#p6" aria-label="See the preprint details: publication 6">See the preprint details</a></p>
+  </div>
+</article>
+<article class="work k-ochre plain" id="infrastructure" data-kind="ochre">
+  <div>
+    <p class="kind">Data and systems</p>
+    <h3>Data infrastructure for a prospective imaging study</h3>
+    <p class="ask">How do 1,400 patients’ scans become usable data?</p>
+    <div class="scale"><p class="big">1,400+</p><p>head and neck cancer patients in the prospective cohort</p></div>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Built the DICOM retrieval pipeline on Orthanc PACS, then automated segmentation and PyRadiomics extraction. Set up AWS S3 backups with automated error recovery and coordinated annotation across units.</dd>
+      <dt>What I found</dt><dd>A prospective head and neck cohort of more than 1,400 patients, with DICOM metadata problems fixed before they reach a model.</dd>
+      <dt>Why it matters</dt><dd>Every model trained on this cohort depends on this step, and errors made here are easy to miss later.</dd>
+    </dl>
+    <div class="facts"><p><b>Funded by:</b> DBT/Wellcome Trust India Alliance</p><p><b>Tools:</b> Python, Orthanc, DICOM, AWS S3</p></div>
+    
+  </div>
+</article>
+<article class="work k-ochre plain" id="chavi" data-kind="ochre">
+  <div>
+    <p class="kind">Data and systems</p>
+    <h3>CHAVI, India’s national oncology imaging biobank</h3>
+    <p class="ask">Can hospitals share scans without sharing patients?</p>
+    <div class="scale"><p class="big">304+</p><p>de-identified cases contributed</p></div>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Contributed cases with validated clinical and imaging metadata, anonymised with XNAT and Orthanc.</dd>
+      <dt>What I found</dt><dd>304+ de-identified cases added to India’s first national oncology imaging biobank.</dd>
+      <dt>Why it matters</dt><dd>Models can only be tested at the next hospital if its data can be shared safely.</dd>
+    </dl>
+    <div class="facts"><p><b>With:</b> Tata Memorial Centre and IIT Kharagpur</p><p><b>Tools:</b> XNAT, Orthanc</p></div>
+    
+  </div>
+</article>
+<article class="work k-blue plain" id="thesis" data-kind="blue">
+  <div>
+    <p class="kind">Outcome prediction</p>
+    <h3>Multimodal survival prediction in breast cancer</h3>
+    <p class="ask">Do three kinds of data beat one?</p>
+    <div class="scale"><p class="big">91.2%</p><p>accuracy on METABRIC</p></div>
+  </div>
+  <div>
+    <dl class="tell">
+      <dt>What I did</dt><dd>Designed MGAttCNNMD (Multimodal Gated Attention Convolutional Neural Network integrating Multidimensional Data) in my M.Tech thesis: three gated-attention CNNs for clinical, copy-number and gene-expression data, fused by a stacked random forest.</dd>
+      <dt>What I found</dt><dd>91.2% accuracy on METABRIC, better than every model that used a single data type.</dd>
+      <dt>Why it matters</dt><dd>My first cancer model. It grew into a chapter in an Elsevier book.</dd>
+    </dl>
+    <div class="facts"><p><b>Role:</b> M.Tech thesis, Aligarh Muslim University, advised by Prof. Rashid Ali</p><p><b>Data:</b> METABRIC</p></div>
+    <p class="actions"><a class="btn" href="https://github.com/hash123shaikh/Master-Thesis" aria-label="Code on GitHub: Multimodal survival prediction in breast cancer">Code on GitHub</a><a class="btn" href="../publications/#p7" aria-label="See the book chapter: publication 7">See the book chapter</a></p>
+  </div>
+</article>
+</section>
 </div>
-<footer>Last updated December 2026. <a href="../files/CV_Hasan_Shaikh.pdf">Download the CV</a>.</footer>
 </main>
-</div>
-<script src="../assets/theme.js"></script>
+<footer>
+  <span class="grow">Hasan Shaikh. Last updated December 2026.</span>
+  <a href="mailto:hasanshaikh3198@gmail.com">Email</a>
+  <a href="https://scholar.google.com/citations?user=9jjwZ8cAAAAJ">Google Scholar</a>
+  <a href="https://github.com/hash123shaikh">GitHub</a>
+  <a href="https://orcid.org/0009-0009-3806-613X">ORCID</a>
+  <a href="https://www.linkedin.com/in/hasann-shaikh/">LinkedIn</a>
+</footer>
+<script src="../assets/site.js?v=20261229c"></script>
 </body>
 </html>
