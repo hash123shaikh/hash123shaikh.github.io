@@ -13,10 +13,10 @@
 <meta property="og:image" content="https://hash123shaikh.github.io/assets/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=20261229c">
+<link rel="stylesheet" href="../assets/style.css?v=20261229d">
 <link rel="icon" href="../assets/img/hasan-shaikh.jpg">
 <script src="../assets/theme.js"></script>
-<noscript><style>.mode,.map,.compare input,.compare .line::after{display:none}</style></noscript>
+<noscript><style>.mode,.map,.compare input,.compare .line::after,.drag{display:none}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -53,8 +53,8 @@
   <div>
     <dl class="tell">
       <dt>What I did</dt><dd>Built a system that combines CT, radiology readings, RNA and clinical data to tell adenocarcinoma from squamous cell carcinoma, then answers, answers with caution or declines. It searches 10,113 PubMed passages, and a second model checks every sentence of the explanation against its source.</dd>
-      <dt>What I found</dt><dd>Combining the data types helped for cancer type: +0.109 AUROC over clinical data alone (95% CI 0.030 to 0.186, exploratory). Checking the evidence did not measurably help the system notice its own mistakes, in 410 patients or in 78 from a separate dataset.</dd>
-      <dt>Why it matters</dt><dd>A convincing explanation is not proof of a right answer. This had to be measured, not assumed.</dd>
+      <dt>What I found</dt><dd>Combining the data types helped for cancer type: +0.109 AUC over clinical data alone (95% CI 0.030 to 0.186, exploratory). Checking the evidence did not measurably help the system notice its own mistakes, in 410 patients or in 78 from a separate dataset.</dd>
+      <dt>Why it matters</dt><dd>A convincing explanation is not proof of a right answer.</dd>
     </dl>
     <div class="facts"><p><b>Data:</b> NSCLC-Radiomics, NSCLC Radiogenomics and NSCLC-Radiomics-Genomics, all public</p><p><b>Tools:</b> CT-FM, MedCPT, Qwen3-VL, DeBERTa, retrieval-augmented generation</p></div>
     <p class="actions"><a class="btn solid" href="https://hash123shaikh.github.io/trustworthy-multimodal-ai/" aria-label="Open the demo: Trustworthy multimodal AI">Open the demo</a><a class="btn" href="https://github.com/hash123shaikh/trustworthy-multimodal-ai" aria-label="Code on GitHub: Trustworthy multimodal AI">Code on GitHub</a></p>
@@ -87,7 +87,7 @@
   <div>
     <dl class="tell">
       <dt>What I did</dt><dd>Built the whole path: XGBoost scores the patient, K-means finds the closest risk group, and the more urgent answer sets the recall at 3 years, 12 months or now. It runs as a demonstration service on public data with daily drift monitoring, and has not guided patient care.</dd>
-      <dt>What I found</dt><dd>It ran for 43 days without a failed run, and running it exposed a fault: the reported AUC of 0.85 came from patients counted more than once. Counted once each, it is 0.60 (95% CI 0.52 to 0.67).</dd>
+      <dt>What I found</dt><dd>In 43 days no run failed, but the service exposed a fault: the reported AUC of 0.85 came from patients counted more than once. Counted once each, it is 0.60 (95% CI 0.52 to 0.67).</dd>
       <dt>Why it matters</dt><dd>A reported score can climb while the model gets no better on new patients. Monitoring needs checking too.</dd>
     </dl>
     <div class="facts"><p><b>Data:</b> UCI Cervical Cancer Risk Factors, 858 patients, public</p><p><b>Tools:</b> XGBoost, SHAP, FastAPI, Docker</p></div>
@@ -104,7 +104,7 @@
   <div>
     <dl class="tell">
       <dt>What I did</dt><dd>Trained GCN, GAT and GraphSAGE on 519 patients with head and neck cancer, using real gene networks, shuffled copies and none. Simulations with up to 6,000 patients tested when a network can help.</dd>
-      <dt>What I found</dt><dd>No detectable gain for progression-free interval: C-index 0.594 with the real network and 0.582 with a shuffled one (difference 95% CI −0.040 to +0.063). The genes the model called important mostly reflected how connected they were. In simulations, a network helped only when linked genes act together and the model can find them.</dd>
+      <dt>What I found</dt><dd>No detectable gain for progression-free interval: C-index 0.594 with the real network and 0.582 with a shuffled one (difference 95% CI −0.040 to +0.063). The genes the model called important mostly reflected how connected they were. In simulations, a network helped only when linked genes acted together and the model could find them.</dd>
       <dt>Why it matters</dt><dd>An importance score can look like biology and come from the shape of the network. A shuffled copy is the control that shows it.</dd>
     </dl>
     <div class="facts"><p><b>Role:</b> Sole author, paper under submission</p><p><b>Data:</b> TCGA-HNSC, STRING v12 and Reactome, public</p><p><b>Tools:</b> PyTorch Geometric, integrated gradients, survival analysis</p></div>
@@ -124,7 +124,7 @@
   <div>
     <dl class="tell">
       <dt>What I did</dt><dd>Described the primary and nodal tumour together with CT radiomics and linked similar patients in a graph (GCN, GraphSAGE, GAT). Trained on 294 patients from four Canadian centres and tested on 137 external patients.</dd>
-      <dt>What I found</dt><dd>External AUC of 0.85–0.87 for distant metastasis, better than a published CNN in 9 of 12 settings. The gain came with adding the nodal tumour; controls without edges showed no clear gain from the graph.</dd>
+      <dt>What I found</dt><dd>External AUC of 0.85–0.87 for distant metastasis. Overall, the models outperformed a published CNN in 9 of 12 settings. The gain came with adding the nodal tumour; controls without edges showed no clear gain from the graph.</dd>
       <dt>Why it matters</dt><dd>The simple control changed the conclusion. Without it, the graph would have taken the credit.</dd>
     </dl>
     <div class="facts"><p><b>Role:</b> Sole author, under submission</p><p><b>Tools:</b> PyTorch, PyTorch Geometric, PyRadiomics</p></div>
@@ -136,7 +136,7 @@
     <p class="kind">Validation and trust</p>
     <h3>Reproducing a published prognosis model</h3>
     <p class="ask">If I run the same code, do I get the same result?</p>
-    <div class="scale"><p class="small" style="margin:0">Best AUC for distant metastasis</p><div class="track" role="img" aria-label="Best AUC for distant metastasis: 0.86 for original patients, 0.74 for our patients"><i style="--from:48.0%;--to:72.0%"></i><b class="was" style="--x:72.0%"></b><b style="--x:48.0%"></b><span style="--x:72.0%">0.86</span><span style="--x:48.0%">0.74</span><small class="r" style="--x:72.0%">original patients</small><small class="l" style="--x:48.0%">our patients</small></div><p class="small" style="margin:1rem 0 0">Scale from 0.5 (coin toss) to 1.0 (perfect).</p></div>
+    <div class="scale"><p class="small" style="margin:0">Best AUC for distant metastasis</p><div class="track" role="img" aria-label="Best AUC for distant metastasis: 0.86 (original patients), 0.74 (our patients)"><i style="--from:48.0%;--to:72.0%"></i><b class="was" style="--x:72.0%"></b><b style="--x:48.0%"></b><span style="--x:72.0%">0.86</span><span style="--x:48.0%">0.74</span><small class="r" style="--x:72.0%">original patients</small><small class="l" style="--x:48.0%">our patients</small></div><p class="small" style="margin:1rem 0 0">Scale from 0.5 (coin toss) to 1.0 (perfect).</p></div>
   </div>
   <div>
     <dl class="tell">
@@ -161,7 +161,7 @@
       <dt>What I found</dt><dd>The final signature uses 10 features, 2 clinical and 8 radiomic. Built on 141 chemoradiation patients, it reached an AUC of 0.82 (95% CI 0.66 to 0.94) in 35 held-out patients from the same hospital.</dd>
       <dt>Why it matters</dt><dd>The planning scan is made anyway, so a validated signal would need no extra scan. With 35 test patients the interval is wide, and external validation is planned.</dd>
     </dl>
-    <div class="facts"><p><b>Shown at:</b> ESTRO 2026, Stockholm (digital poster highlight); related first-author paper accepted at AIHC 2025</p><p><b>Tools:</b> scikit-learn, PyRadiomics</p></div>
+    <div class="facts"><p><b>Role:</b> Third author of the ESTRO 2026 abstract (digital poster highlight, Stockholm); first author of a related paper accepted at AIHC 2025</p><p><b>Tools:</b> scikit-learn, PyRadiomics</p></div>
     <p class="actions"><a class="btn" href="../publications/#p5" aria-label="See the paper details: publication 5">See the paper details</a></p>
   </div>
 </article>
@@ -170,7 +170,7 @@
     <p class="kind">Segmentation</p>
     <h3>AGSR-Net for tumour segmentation</h3>
     <p class="ask">Can a network learn to ignore the background?</p>
-    <div class="scale"><p class="small" style="margin:0">Median Dice (higher is better)</p><div class="track" role="img" aria-label="Median Dice (higher is better): 0.70 for nnU-Net, 0.73 for AGSR-Net"><i style="--from:57.1%;--to:65.7%"></i><b class="was" style="--x:57.1%"></b><b style="--x:65.7%"></b><span style="--x:48%">0.70</span><span style="--x:75%">0.73</span><small class="l" style="--x:57.1%">nnU-Net</small><small class="r" style="--x:65.7%">AGSR-Net</small></div><p class="small" style="margin:1rem 0 0">Scale from 0.50 to 0.85.</p></div>
+    <div class="scale"><p class="small" style="margin:0">Median Dice (higher is better)</p><div class="track" role="img" aria-label="Median Dice (higher is better): 0.70 (nnU-Net), 0.73 (AGSR-Net)"><i style="--from:57.1%;--to:65.7%"></i><b class="was" style="--x:57.1%"></b><b style="--x:65.7%"></b><span class="l" style="--x:57.1%">0.70</span><span class="r" style="--x:65.7%">0.73</span><small class="l" style="--x:57.1%">nnU-Net</small><small class="r" style="--x:65.7%">AGSR-Net</small></div><p class="small" style="margin:1rem 0 0">Scale from 0.50 to 0.85.</p></div>
   </div>
   <div>
     <dl class="tell">
@@ -187,11 +187,11 @@
     <p class="kind">Segmentation</p>
     <h3>Head and neck tumour segmentation from CT alone</h3>
     <p class="ask">How much do a few local cases help?</p>
-    <div class="scale"><p class="small" style="margin:0">Median Dice (higher is better)</p><div class="track" role="img" aria-label="Median Dice (higher is better): 0.60 for public data only, 0.71 for with CMC data"><i style="--from:44.4%;--to:68.9%"></i><b class="was" style="--x:44.4%"></b><b style="--x:68.9%"></b><span style="--x:44.4%">0.60</span><span style="--x:68.9%">0.71</span><small class="l" style="--x:44.4%">public data only</small><small class="r" style="--x:68.9%">with CMC data</small></div><p class="small" style="margin:1rem 0 0">Scale from 0.40 to 0.85.</p></div>
+    <div class="scale"><p class="small" style="margin:0">Median Dice (higher is better)</p><div class="track" role="img" aria-label="Median Dice (higher is better): 0.60 (public data only), 0.71 (with CMC data)"><i style="--from:44.4%;--to:68.9%"></i><b class="was" style="--x:44.4%"></b><b style="--x:68.9%"></b><span style="--x:44.4%">0.60</span><span style="--x:68.9%">0.71</span><small class="l" style="--x:44.4%">public data only</small><small class="r" style="--x:68.9%">with CMC data</small></div><p class="small" style="margin:1rem 0 0">Scale from 0.40 to 0.85.</p></div>
   </div>
   <div>
     <dl class="tell">
-      <dt>What I did</dt><dd>Curated CT scans and tumour contours from CMC Vellore and trained a 3D nnU-Net on 166 patients: 136 public (HN1) and 30 from CMC.</dd>
+      <dt>What I did</dt><dd>Curated CT scans and tumour contours from CMC Vellore to train a 3D nnU-Net on 166 patients: 136 public (HN1) and 30 from CMC.</dd>
       <dt>What I found</dt><dd>In three-fold cross-validation, adding the CMC cases raised the median Dice from 0.60 to 0.71, but the global Dice only from 0.63 to 0.65.</dd>
       <dt>Why it matters</dt><dd>A few local cases may help, but the size of the gain depends on how it is measured.</dd>
     </dl>
@@ -209,7 +209,7 @@
   <div>
     <dl class="tell">
       <dt>What I did</dt><dd>Built the DICOM retrieval pipeline on Orthanc PACS, then automated segmentation and PyRadiomics extraction. Set up AWS S3 backups with automated error recovery and coordinated annotation across units.</dd>
-      <dt>What I found</dt><dd>A prospective head and neck cohort of more than 1,400 patients, with DICOM metadata problems fixed before they reach a model.</dd>
+      <dt>What I found</dt><dd>DICOM metadata problems are now fixed before the scans reach a model.</dd>
       <dt>Why it matters</dt><dd>Every model trained on this cohort depends on this step, and errors made here are easy to miss later.</dd>
     </dl>
     <div class="facts"><p><b>Funded by:</b> DBT/Wellcome Trust India Alliance</p><p><b>Tools:</b> Python, Orthanc, DICOM, AWS S3</p></div>
@@ -225,11 +225,11 @@
   </div>
   <div>
     <dl class="tell">
-      <dt>What I did</dt><dd>Contributed cases with validated clinical and imaging metadata, anonymised with XNAT and Orthanc.</dd>
+      <dt>What I did</dt><dd>Contributed cases with validated clinical and imaging metadata, de-identified with XNAT and Orthanc.</dd>
       <dt>What I found</dt><dd>304+ de-identified cases added to India’s first national oncology imaging biobank.</dd>
       <dt>Why it matters</dt><dd>Models can only be tested at the next hospital if its data can be shared safely.</dd>
     </dl>
-    <div class="facts"><p><b>With:</b> Tata Memorial Centre and IIT Kharagpur</p><p><b>Tools:</b> XNAT, Orthanc</p></div>
+    <div class="facts"><p><b>With:</b> Tata Medical Center, Kolkata, and IIT Kharagpur</p><p><b>Tools:</b> XNAT, Orthanc</p></div>
     
   </div>
 </article>
@@ -244,7 +244,7 @@
     <dl class="tell">
       <dt>What I did</dt><dd>Designed MGAttCNNMD (Multimodal Gated Attention Convolutional Neural Network integrating Multidimensional Data) in my M.Tech thesis: three gated-attention CNNs for clinical, copy-number and gene-expression data, fused by a stacked random forest.</dd>
       <dt>What I found</dt><dd>91.2% accuracy on METABRIC, better than every model that used a single data type.</dd>
-      <dt>Why it matters</dt><dd>My first cancer model. It grew into a chapter in an Elsevier book.</dd>
+      <dt>Why it matters</dt><dd>My first cancer model. The same topic led to a review chapter in an Elsevier book.</dd>
     </dl>
     <div class="facts"><p><b>Role:</b> M.Tech thesis, Aligarh Muslim University, advised by Prof. Rashid Ali</p><p><b>Data:</b> METABRIC</p></div>
     <p class="actions"><a class="btn" href="https://github.com/hash123shaikh/Master-Thesis" aria-label="Code on GitHub: Multimodal survival prediction in breast cancer">Code on GitHub</a><a class="btn" href="../publications/#p7" aria-label="See the book chapter: publication 7">See the book chapter</a></p>
@@ -261,6 +261,6 @@
   <a href="https://orcid.org/0009-0009-3806-613X">ORCID</a>
   <a href="https://www.linkedin.com/in/hasann-shaikh/">LinkedIn</a>
 </footer>
-<script src="../assets/site.js?v=20261229c"></script>
+<script src="../assets/site.js?v=20261229d"></script>
 </body>
 </html>

@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hasan Shaikh – Medical imaging AI that holds up at the next hospital</title>
+<title>Hasan Shaikh – Does medical imaging AI hold up at the next hospital?</title>
 <meta name="description" content="Hasan Shaikh, data scientist at QIRAIL, Christian Medical College Vellore. Medical imaging AI for cancer, external validation and reproducibility, with interactive demos. Looking for a PhD position.">
 <link rel="canonical" href="https://hash123shaikh.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Hasan Shaikh – Medical imaging AI that holds up at the next hospital">
+<meta property="og:title" content="Hasan Shaikh – Does medical imaging AI hold up at the next hospital?">
 <meta property="og:description" content="Hasan Shaikh, data scientist at QIRAIL, Christian Medical College Vellore. Medical imaging AI for cancer, external validation and reproducibility, with interactive demos. Looking for a PhD position.">
 <meta property="og:url" content="https://hash123shaikh.github.io/">
 <meta property="og:image" content="https://hash123shaikh.github.io/assets/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=20261229c">
+<link rel="stylesheet" href="assets/style.css?v=20261229d">
 <link rel="icon" href="assets/img/hasan-shaikh.jpg">
 <script src="assets/theme.js"></script>
-<noscript><style>.mode,.map,.compare input,.compare .line::after{display:none}</style></noscript>
+<noscript><style>.mode,.map,.compare input,.compare .line::after,.drag{display:none}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -53,7 +53,7 @@
     </div>
     <figcaption>
       <ul class="key"><li style="--c:#E85454">Muscle</li><li style="--c:#F4C430">Chest wall fat</li><li style="--c:#78D658">Vertebral marrow</li><li style="--c:#56C8F0">Lung edge; dots are very dark lung (emphysema or noise)</li></ul>
-      Drag across the scan to see what the software finds. A de-identified patient from <a href="https://doi.org/10.7937/K9/TCIA.2017.7hs46erv">NSCLC Radiogenomics</a> (CC BY 3.0), from my <a href="https://hash123shaikh.github.io/ct-bodycomp-nsclc/">body composition project</a>; colours added.
+      <span class="drag">Drag across the scan to see what the software finds.</span> A de-identified patient from <a href="https://doi.org/10.7937/K9/TCIA.2017.7hs46erv">NSCLC Radiogenomics</a> (CC BY 3.0), from my <a href="https://hash123shaikh.github.io/ct-bodycomp-nsclc/">body composition project</a>; colours added.
     </figcaption>
   </figure>
 </div>
@@ -72,7 +72,7 @@
       <div class="track" role="img" aria-label="AUC 0.85 as reported, 0.60 with each patient counted once" style="--c:var(--ochre)"><i style="--from:20%;--to:70%"></i><b class="was" style="--x:70%"></b><b style="--x:20%"></b><span style="--x:70%">0.85</span><span style="--x:20%">0.60</span><small style="--x:70%">reported</small><small style="--x:20%">each patient once</small></div>
     </li>
     <li>
-      <div><h3>Tested on patients it had never seen</h3><p>My graph networks for distant metastasis, trained on data from four Canadian centres and tested on 137 external patients. The gain came with adding the nodal tumour, not from the graph. <a href="projects/#gnn">About the graph networks</a></p></div>
+      <div><h3>Tested on patients the model had never seen</h3><p>I trained graph networks for distant metastasis on data from four Canadian centres and tested them on 137 external patients. The gain came with adding the nodal tumour, not from the graph. <a href="projects/#gnn">About the graph networks</a></p></div>
       <div class="track" role="img" aria-label="AUC 0.85 to 0.87 on external patients" style="--c:var(--blue)"><i style="--from:70%;--to:74%"></i><b style="--x:70%"></b><b style="--x:74%"></b><span style="--x:72%">0.85–0.87</span><small style="--x:72%">external patients</small></div>
     </li>
   </ul>
@@ -121,12 +121,12 @@
     <h2>How I got here</h2>
     <p style="margin-top:1rem">I came to medical imaging through computer science, with a detour through quantitative finance. Backtesting trading strategies taught me how easily a model can fit the past and fail on the future.</p>
     <p>Since 2024 I have worked at Christian Medical College Vellore, next to the radiation oncologists, physicists and patients that my models are meant for. I built the DICOM pipeline for a prospective imaging study of more than 1,400 head and neck cancer patients, and I develop and test models for segmentation, recurrence and metastasis.</p>
-    <p>One result changed how I think. When I reproduced a published deep learning study, its released weights matched the paper, but models retrained from the same code drifted. Since then I treat external validation, ablation and open code as part of the work, not as an extra.</p>
-    <p><strong>Published so far:</strong> an <a href="publications/#p5">ESTRO 2026 abstract</a>, a <a href="publications/#p6">medRxiv preprint</a> and an <a href="publications/#p7">Elsevier book chapter</a>, with an <a href="publications/#p4">AIHC 2025 paper</a> accepted.</p>
+    <p>One result changed how I think. When I retrained a published deep learning model from its own code, the results drifted. Since then I treat external validation, ablation and open code as part of the work.</p>
+    <p><strong>Published so far:</strong> an <a href="publications/#p5">ESTRO 2026 abstract</a>, a <a href="publications/#p6">medRxiv preprint</a> and an <a href="publications/#p7">Elsevier book chapter</a>, with an <a href="publications/#p4">AIHC 2025 paper</a> accepted. My <a href="publications/#p2">reproduction study</a> is under peer review at <em>Scientific Reports</em>.</p>
     <details>
       <summary>Read the longer story</summary>
-      <p>I finished my B.Tech at AKTU Lucknow with an honours degree, in the top 1% of my class, and then did an M.Tech at Aligarh Muslim University. There, with Prof. Rashid Ali, I built my first cancer model: a multimodal network that combined clinical, copy-number and gene-expression data to predict breast cancer survival. It reached 91.2% accuracy on METABRIC and became a chapter in an Elsevier book.</p>
-      <p>CMC is one of India’s leading cancer centres. There I also curated CT data for segmentation models with NIT Karnataka, and contributed cases to CHAVI, India's first national oncology imaging biobank. On data from the prospective study I developed a radiomics-clinical signature for recurrence, selected as a digital poster highlight at ESTRO 2026, and separately, graph neural networks that predict metastasis and survival from the primary and nodal tumour together.</p>
+      <p>I finished my B.Tech at AKTU Lucknow with an honours degree, in the top 1% of my class, and then did an M.Tech at Aligarh Muslim University. There, with Prof. Rashid Ali, I built my first cancer model: a multimodal network that combined clinical, copy-number and gene-expression data to predict breast cancer survival. It reached 91.2% accuracy on METABRIC, and we also wrote a review chapter on cancer survival prediction for an Elsevier book.</p>
+      <p>At CMC I also curated CT data for segmentation models with NIT Karnataka, and contributed cases to CHAVI, India’s first national oncology imaging biobank. On data from the prospective study I developed a radiomics-clinical signature for recurrence, selected as a digital poster highlight at ESTRO 2026, and separately, graph neural networks that predict metastasis and survival from the primary and nodal tumour together.</p>
       <p>I also teach and organise. I ran all three Workshops on Radiomics and Auto-Segmentation at CMC Vellore, hands-on courses for clinicians, medical physicists and researchers, and helped run the Head and Neck Cancer Survivorship Program and the 2nd Winter Symposium on Health Data and AI.</p>
     </details>
   </div>
@@ -165,6 +165,6 @@
   <a href="https://orcid.org/0009-0009-3806-613X">ORCID</a>
   <a href="https://www.linkedin.com/in/hasann-shaikh/">LinkedIn</a>
 </footer>
-<script src="assets/site.js?v=20261229c"></script>
+<script src="assets/site.js?v=20261229d"></script>
 </body>
 </html>
