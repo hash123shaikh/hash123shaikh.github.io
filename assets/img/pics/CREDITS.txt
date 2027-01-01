@@ -1,0 +1,19 @@
+Free drawings used in the pictures, from the open collection Bioicons (https://bioicons.com), turned into small images.
+
+tumour        carcinoma                 Servier Medical Art   CC BY 3.0
+larynx        larynx                    Servier Medical Art   CC BY 3.0
+rna           dna-single-stranded-ribbon  Servier Medical Art CC BY 3.0  (stands for RNA)
+paper         scientific-article        not named by Bioicons CC BY 4.0
+report        Document                  OpenClipart           CC0
+database      database-colored          OpenClipart           CC0
+breast        breast-cancer-small       Servier Medical Art   CC BY 3.0
+chromosome    chromosome-blue           Servier Medical Art   CC BY 3.0
+padlock       padlock-closed            Servier Medical Art   CC BY 3.0
+server        Server_rack               DBCLS, Japan          CC BY 4.0
+lymph-node    Structure_of_lymph_nodes  DBCLS, Japan          CC BY 4.0
+
+Licences: https://creativecommons.org/licenses/by/3.0/  https://creativecommons.org/licenses/by/4.0/
+
+ct-sharp, ct-soft: patients R01-030 and AMC-022, NSCLC Radiogenomics, The Cancer Imaging Archive,
+doi:10.7937/K9/TCIA.2017.7hs46erv, CC BY 3.0. Cropped; pixels below -950 HU and the edge of the lung coloured blue.
+Gene links: STRING v12 (https://string-db.org), CC BY 4.0, and a shuffled copy in which every gene keeps its number of links.
