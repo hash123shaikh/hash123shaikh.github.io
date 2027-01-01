@@ -114,8 +114,24 @@ details[open]>summary::before{content:"\2212"}
 .panel{border:1px solid var(--line);border-radius:10px;padding:1.3rem 1.4rem 1.5rem;background:var(--raised);display:flex;flex-direction:column}
 .fig{color:var(--accent);font-weight:600;font-size:.9rem;margin:0 0 .15rem}
 .panel>h3{font-size:1.45rem;margin-bottom:1rem}
-.checked{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-.checked li{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:6px;padding:.95rem 1.1rem .8rem}
+.checked{display:grid;gap:1rem}
+.checked li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.15fr);gap:1.6rem;align-items:center;border:1px solid var(--line);border-radius:6px;padding:1.1rem 1.2rem}
+.checked .held{background:var(--tint)}.checked .held .i{color:var(--accent);margin-right:.45rem;vertical-align:-.15em}
+.checked .num{font:400 1.5rem/1.25 var(--display);color:var(--accent);margin:.8rem 0 .6rem}.checked .num span{font-size:1rem;color:var(--muted)}
+.zoom{display:block;position:relative;color:inherit;text-decoration:none;cursor:zoom-in}
+.zoom img{width:100%;height:auto}.zoom.paper img{background:#fff;border-radius:4px}
+.frame{display:block;position:relative}.frame.crop{overflow:hidden}.frame.crop img{position:absolute;left:0;top:var(--up)}
+.hint{position:absolute;right:.5rem;bottom:.5rem;padding:.2rem .6rem;border-radius:4px;background:var(--ink);color:var(--paper);font-size:.82rem;opacity:0;transition:opacity .15s}
+.zoom:hover .hint,.zoom:focus-visible .hint{opacity:1}
+@media (hover:none),(max-width:44rem){.hint{position:static;display:block;width:max-content;margin:.5rem 0 0 auto;opacity:1;background:none;color:var(--accent);text-decoration:underline;padding:0}}
+.viz .zoom{padding:1rem}
+.full{width:min(96vw,78rem);max-width:none;max-height:94vh;overflow:hidden;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.full[open]{display:flex;flex-direction:column}
+.full::backdrop{background:rgb(0 0 0/.6)}
+.full header{position:sticky;top:0;left:0;display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:.7rem 1rem;background:var(--paper);border-bottom:1px solid var(--line);font-weight:600;z-index:1}
+.full .room{overflow:auto;flex:1;min-height:0;padding:1rem}
+.full img{width:100%;min-width:54rem;max-width:none;height:auto;margin:auto}.full img[src*=".svg"]{max-width:64rem}
+.full .white{background:#fff}
 .checked p,.ideas p{margin:.2rem 0 0;color:var(--muted);font-size:.94rem;line-height:1.5}
 .holds{display:flex;gap:.8rem;background:var(--tint);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;padding:.9rem 1.1rem;margin:.9rem 0;font-size:.97rem;max-width:none}
 .holds .i{width:1.5rem;height:1.5rem;color:var(--accent);margin-top:.1rem}
@@ -253,7 +269,6 @@ footer .grow{margin-right:auto}
 .pic .ci{stroke:var(--accent);stroke-width:4}.pic .dash{stroke:var(--muted);stroke-dasharray:2 3}
 .pic .ar{fill:none;stroke:var(--muted);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .pic .h1{fill:var(--accent)}.pic .h2{fill:var(--accent);opacity:.65}.pic .h3{fill:var(--accent);opacity:.4}.pic .h4{fill:var(--accent);opacity:.2}
-.checked .pic{margin:auto 0;padding-top:.8rem}
 .pic .g{stroke:var(--muted);opacity:.45}
 .checked .cap{margin:.5rem 0 .2rem;font-size:.86rem;line-height:1.45}
 .ka{color:var(--accent)}.kw{color:var(--warm)}
@@ -290,7 +305,7 @@ footer .grow{margin-right:auto}
   .awards{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:56rem){
-  .hello,.intro,.checked,.ideas,.split,.invite,.pair,.twocol{grid-template-columns:minmax(0,1fr)}
+  .hello,.intro,.checked li,.ideas,.split,.invite,.pair,.twocol{grid-template-columns:minmax(0,1fr)}
   .hello{gap:1.6rem}
   .hello aside{display:contents}
   .hello aside>img{order:-2;width:10rem;margin:0}
@@ -306,7 +321,7 @@ footer .grow{margin-right:auto}
   .contact{gap:.2rem}.contact dd{margin-bottom:1rem}
   .panel{padding:1.1rem .9rem 1.2rem}
   .checked li{padding-inline:.8rem}
-  .pic{font-size:12.5px}.checked .pic{font-size:13px}.checked .pic .t8{font-size:11.5px}
+  .pic{font-size:12.5px}
 }
 @media (forced-colors:active){.key li::before,.pic{forced-color-adjust:none}.filter button[aria-pressed="true"]{background:Highlight;color:HighlightText}.tabs a:not([aria-current]){border-color:Canvas}}
 @media print{.bar,.filter,.scan,.actions{display:none}}

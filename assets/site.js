@@ -42,4 +42,28 @@
     // a link to one item must always find it
     addEventListener("hashchange", function () { var t = document.getElementById(location.hash.slice(1)); if (t && t.closest("[hidden]")) { choose("all"); t.scrollIntoView(); } });
   }
+
+  // a diagram opens at full size on the same page; without this script the link opens the picture
+  var zooms = document.querySelectorAll("a.zoom");
+  if (zooms.length && window.HTMLDialogElement) {
+    var full = document.createElement("dialog");
+    full.className = "full";
+    full.innerHTML = '<header><span id="full-title"></span><button class="btn" type="button">Close</button></header><div class="room" tabindex="0" role="group" aria-labelledby="full-title"></div>';
+    full.setAttribute("aria-labelledby", "full-title");
+    document.body.appendChild(full);
+    var room = full.querySelector(".room");
+    full.querySelector("button").addEventListener("click", function () { full.close(); });
+    full.addEventListener("click", function (e) { if (e.target === full) full.close(); });
+    zooms.forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        full.querySelector("span").textContent = a.dataset.title;
+        room.textContent = "";
+        a.querySelectorAll("img").forEach(function (i) { var c = i.cloneNode(); c.loading = "eager"; room.appendChild(c); });
+        room.classList.toggle("white", a.classList.contains("paper"));
+        full.showModal(); room.scrollTo(0, 0);
+      });
+    });
+  }
 })();

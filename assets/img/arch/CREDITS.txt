@@ -1,0 +1,13 @@
+Architecture diagrams by Hasan Shaikh, copied from the README files of the projects at https://github.com/hash123shaikh
+
+reproduction      reproducibility-hnc-cnn
+gnn               Radiomics_Graph_Attention_Network_HNC
+thesis            Master-Thesis
+body-composition  ct-bodycomp-nsclc
+gene-networks     gene-network-prior-gnn-hnscc
+cervical          cervical-cancer-ml-pipeline
+trustworthy       trustworthy-multimodal-ai
+
+Scans: patient LUNG1-001 of NSCLC-Radiomics (doi:10.7937/K9/TCIA.2015.PF0M9REI) in body-composition, and one patient of
+Head-Neck-Radiomics-HN1 (doi:10.7937/tcia.2019.8kap372n) in gnn. The Cancer Imaging Archive, public and de-identified.
+Small drawings inside the diagrams are credited in the README of each project.
